@@ -19,17 +19,6 @@ This repo contains two versions of the MeetingAgent:
 
 ---
 
-## 📂 Repository Structure
-
-meeting-agent/
-│
-├── meeting_agent_v1.py    # Rule-based summarizer with narrative output
-├── meeting_agent_v2.py    # Stable, embedding-based summarizer (recommended)
-├── README.txt             # You are here
-└── requirements.txt       # Pip dependencies
-
----
-
 # 🚀 Features
 
 ### ✔️ Version 1: Rule-Based Meeting Agent
